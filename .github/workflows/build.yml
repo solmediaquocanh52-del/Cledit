@@ -1,0 +1,46 @@
+name: Build ClownEdit rootless
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Mở gói nguồn (nếu repo chỉ chứa file zip)
+        run: |
+          if [ ! -f Makefile ]; then
+            ZIP=$(ls *.zip | sort -V | tail -n 1)
+            unzip -o "$ZIP" -x '.github/*'
+          fi
+          test -f Makefile && test -f control
+
+      - name: Chuẩn hoá quyền file
+        run: find . -path ./.git -prune -o -type d -exec chmod 755 {} + -o -type f -exec chmod 644 {} +
+
+      - name: Cài công cụ
+        run: |
+          brew install ldid dpkg make
+          echo "$(brew --prefix make)/libexec/gnubin" >> $GITHUB_PATH
+
+      - name: Cài Theos và SDK
+        run: |
+          git clone --recursive --depth=1 https://github.com/theos/theos.git $HOME/theos
+          git clone --depth=1 https://github.com/theos/sdks.git /tmp/sdks
+          cp -R /tmp/sdks/iPhoneOS16.5.sdk $HOME/theos/sdks/
+          echo "THEOS=$HOME/theos" >> $GITHUB_ENV
+
+      - name: Build
+        run: make package FINALPACKAGE=1
+
+      - name: Lấy version
+        id: v
+        run: echo "version=$(awk '/^Version:/{print $2}' control)" >> $GITHUB_OUTPUT
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ClownEdit-${{ steps.v.outputs.version }}-rootless
+          path: packages/*.deb
+          if-no-files-found: error

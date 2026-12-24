@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>ClownEdit 1.0.39 (rootless): Facebook giữ bản sửa sau khi mở lại app, khôi phục gỡ được lớp phủ, chữ dài không mất dòng cuối. Messenger khôi phục thì khung co lại, app sắp xếp lại thì giãn lại tối đa 3 lần.</string>
+			<key>label</key>
+			<string>Trạng thái</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Bật ClownEdit</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.anhdang.clownedit</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Bật ClownEdit (tổng)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Dò theo từng app</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.anhdang.clownedit</string>
+			<key>key</key>
+			<string>app_messenger</string>
+			<key>label</key>
+			<string>Messenger</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.anhdang.clownedit</string>
+			<key>key</key>
+			<string>app_whatsapp</string>
+			<key>label</key>
+			<string>WhatsApp</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.anhdang.clownedit</string>
+			<key>key</key>
+			<string>app_imessage</string>
+			<key>label</key>
+			<string>Tin nhắn (iMessage) — mã ứng viên</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.anhdang.clownedit</string>
+			<key>key</key>
+			<string>app_instagram</string>
+			<key>label</key>
+			<string>Instagram</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.anhdang.clownedit</string>
+			<key>key</key>
+			<string>app_telegram</string>
+			<key>label</key>
+			<string>Telegram</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.anhdang.clownedit</string>
+			<key>key</key>
+			<string>app_facebook</string>
+			<key>label</key>
+			<string>Facebook</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.anhdang.clownedit</string>
+			<key>key</key>
+			<string>app_tiktok</string>
+			<key>label</key>
+			<string>TikTok</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Cách chính: mở app đích, bấm nút tròn ClownEdit trong app, bấm Dò ngay ngay trong bảng đó rồi Xuất log từ đó. Từ 1.0.5 vòng quét ghi dồn từng 100 dòng vào file trong app nên app có sập giữa chừng thì log vẫn còn tới chỗ sập. Nút Dò ngay bên dưới (phát lệnh cho app đang mở) vẫn giữ.</string>
+			<key>label</key>
+			<string>Dò &amp; trạng thái</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>scanNowTapped</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Dò ngay (app đang mở sẽ quét)</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>statusTapped</string>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>Trạng thái module</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Log dò</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>exportLogTapped</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Báo cáo lỗi (xuất log để gửi)</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>openLogTapped</string>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>label</key>
+			<string>Xem log</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>clearLogTapped</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Xoá log</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Module sửa Messenger có công tắc riêng, mặc định TẮT để phần dò chạy độc lập. Từ 1.0.5 công tắc này đọc thẳng từ file cài đặt nên có hiệu lực thật; trong Messenger còn một công tắc sửa ngay trong bảng ClownEdit (bấm nút tròn trong app) — ăn ngay, lưu trong app, ưu tiên hơn công tắc ở đây. Ấn giữ 0.55 giây lên bong bóng chữ để mở bảng sửa. Nếu Messenger lại văng, tắt công tắc là module sửa nghỉ hẳn (phần dò vẫn chạy).</string>
+			<key>label</key>
+			<string>Sửa Messenger (thử nghiệm)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.anhdang.clownedit</string>
+			<key>key</key>
+			<string>edit_messenger</string>
+			<key>label</key>
+			<string>Bật module sửa Messenger</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Bản sửa (Messenger)</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>clearEditsTapped</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Xoá mọi bản sửa</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>ClownEdit 1.0.39 (rootless): Facebook giữ bản sửa sau khi mở lại app, khôi phục gỡ được lớp phủ, chữ dài không mất dòng cuối. Messenger khôi phục thì khung co lại, app sắp xếp lại thì giãn lại tối đa 3 lần. Log KHÔNG chứa nội dung tin nhắn.</string>
+			<key>label</key>
+			<string>ClownEdit 1.0.39</string>
+		</dict>
+	</array>
+</dict>
+</plist>
